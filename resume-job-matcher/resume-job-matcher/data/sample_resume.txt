@@ -1,0 +1,5 @@
+Final-year B.Tech Computer Science student with hands-on experience in Python and Java.
+Built a Employee Management System using the MERN stack with RESTful APIs, MongoDB and React.
+Proficient in SQL and MySQL for querying and data modeling. Familiar with Git and GitHub.
+Completed coursework in machine learning and natural language processing using Python and scikit-learn.
+Built a scholarship portal with HTML, CSS and JavaScript.

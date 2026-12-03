@@ -1,0 +1,22 @@
+[
+  {
+    "title": "Data Engineer Intern",
+    "company": "Example Analytics",
+    "description": "Build and maintain ETL data pipelines. Strong SQL and Python skills required. Experience with Airflow, Spark and data modeling is a plus. Work with AWS and Docker to deploy workflows."
+  },
+  {
+    "title": "Machine Learning Intern",
+    "company": "Example AI Labs",
+    "description": "Develop machine learning models in Python using scikit-learn and pandas. Experience with NLP and model evaluation required. Familiarity with Git and REST APIs preferred."
+  },
+  {
+    "title": "Full Stack Developer Intern",
+    "company": "Example Web Co",
+    "description": "Build web applications with React, Node.js and MongoDB. Write RESTful APIs and collaborate using Git. Knowledge of JavaScript and HTML/CSS required."
+  },
+  {
+    "title": "Java Backend Intern",
+    "company": "Example Systems",
+    "description": "Develop backend services in Java with SQL databases. Experience with REST APIs and Docker preferred. Familiarity with AWS is a plus."
+  }
+]
